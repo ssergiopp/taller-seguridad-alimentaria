@@ -1,0 +1,6 @@
+﻿datos_dane/
+*.sav
+*.DTA
+*.dbf
+__pycache__/
+.ipynb_checkpoints/
